@@ -1,2 +1,2 @@
-# 1stes-flappy
+sky-hopper
 Mein kostenloses Browsergame
